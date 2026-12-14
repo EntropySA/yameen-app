@@ -2,7 +2,7 @@
 
 Yameen sits in your Mac's menu bar. When you join a meeting on Microsoft Teams, Zoom, Google Meet or Webex, it offers to bring the Yameen assistant into the meeting to take the minutes.
 
-[![Download Yameen for Mac](https://img.shields.io/badge/Download%20Yameen%20for%20Mac-282257?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/EntropySA/yameen-mac/releases/latest/download/Yameen.pkg)
+[![Download Yameen for Mac](https://img.shields.io/badge/Download%20Yameen%20for%20Mac-282257?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/EntropySA/yameen-app/releases/latest/download/Yameen.pkg)
 
 Works on any Mac with macOS 14.2 or later, Apple Silicon or Intel. You need a Yameen account.
 
