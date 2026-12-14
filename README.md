@@ -17,8 +17,8 @@ Yameen starts by itself when the installer finishes.
 
 ## First use
 
-1. Click the **Y** at the top right of the screen, next to the clock, and press **Sign in to Yameen**.
-2. In your first meeting your Mac asks to let Yameen use **Accessibility**. Allow it. This is how Yameen reads the meeting's name and link.
+1. Click the **Y** at the top right of the screen, next to the clock, and press **Sign in to Yameen**. After you sign in, Yameen offers to save your password in your Mac's Keychain so it fills it in next time.
+2. Allow Yameen under **Accessibility**: the Yameen menu shows a red notice with an **Open Accessibility settings** button until you do. Turn on **Yameen** there. This is how Yameen reads the meeting's name and link.
 3. A card appears at the top right of the screen. Press **Join now** to bring Yameen into the meeting.
 
 ## Updates
