@@ -3,7 +3,7 @@
 Yameen sits in your Mac's menu bar. When you join a meeting on Microsoft Teams, Zoom, Google Meet or Webex, it offers to bring the Yameen assistant into the meeting to take the minutes.
 
 > [!WARNING]
-> **Your Mac will say "Yameen.pkg" Not Opened.** This is expected: Yameen is Entropy's internal app.
+> **Your Mac will say "Yameen.pkg" Not Opened.** This is expected: Yameen for Mac, this menu bar app, is an internal Entropy tool.
 > Click **Done**, **not Move to Trash**, then follow step 3 below.
 > Clicked Move to Trash by mistake? Nothing is broken: download it again.
 
